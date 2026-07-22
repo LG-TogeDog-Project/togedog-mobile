@@ -57,6 +57,12 @@ assets/deep_learning/best_v3_float16.tflite
 
 모델 파일의 라이선스와 배포 권한을 확인한 뒤 Release 또는 별도 모델 저장소로 제공하는 방식을 권장합니다.
 
+환경음 분석 서비스는 확장 실험 코드이며, MVP와 공개 모델 배포 범위에는 포함하지 않습니다. 해당 실험을 활성화하려면 별도로 승인된 YAMNet 모델이 필요합니다.
+
+```text
+assets/deep_learning/yamnet.tflite
+```
+
 ## Main Structure
 
 ```text
@@ -75,4 +81,4 @@ lib/
 
 ## Security
 
-API 주소는 소스에 고정하지 않고 `--dart-define`으로 주입합니다. Firebase 설정 파일, 토큰, 인증서와 서명 키는 커밋하지 않습니다.
+API 주소는 소스에 고정하지 않고 `--dart-define`으로 주입합니다. Firebase 설정 파일, 토큰, 인증서와 서명 키는 커밋하지 않습니다. 화면 예시 계정은 `example.com` 도메인의 명시적인 더미 값만 사용하며, iOS 개발팀 서명 설정은 각 개발자의 로컬 환경에서 지정합니다.

@@ -104,7 +104,7 @@ class _Mypage02ScreenState extends State<Mypage02Screen> {
                                       _NameRow(scale: scale, name: displayName),
                                       SizedBox(height: 8 * scale),
                                       Text(
-                                        'kongiappa@gmail.com',
+                                        'user@example.com',
                                         style: TextStyle(
                                           fontFamily: 'LGSmartUI',
                                           fontWeight: FontWeight.w600,
